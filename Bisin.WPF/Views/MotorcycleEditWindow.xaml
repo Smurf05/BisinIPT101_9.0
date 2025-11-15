@@ -1,0 +1,43 @@
+﻿<Window x:Class="Bisin.WPF.Views.MotorcycleEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Edit Motorcycle" Height="360" Width="420" WindowStartupLocation="CenterOwner">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Width="120" VerticalAlignment="Center">Brand:</TextBlock>
+                <TextBox Width="240" Text="{Binding Motorcycle.Brand, UpdateSourceTrigger=PropertyChanged}"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Width="120" VerticalAlignment="Center">Model:</TextBlock>
+                <TextBox Width="240" Text="{Binding Motorcycle.Model, UpdateSourceTrigger=PropertyChanged}"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Width="120" VerticalAlignment="Center">Color:</TextBlock>
+                <TextBox Width="240" Text="{Binding Motorcycle.Color, UpdateSourceTrigger=PropertyChanged}"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Width="120" VerticalAlignment="Center">Engine No.:</TextBlock>
+                <TextBox Width="240" Text="{Binding Motorcycle.EngineNumber, UpdateSourceTrigger=PropertyChanged}"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,6">
+                <TextBlock Width="120" VerticalAlignment="Center">Chassis No.:</TextBlock>
+                <TextBox Width="240" Text="{Binding Motorcycle.ChassisNumber, UpdateSourceTrigger=PropertyChanged}"/>
+            </StackPanel>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Width="90" Margin="4" Content="Save" Command="{Binding SaveCommand}"/>
+            <Button Width="90" Margin="4" Content="Cancel" Command="{Binding CancelCommand}"/>
+        </StackPanel>
+    </Grid>
+</Window>
